@@ -1,7 +1,7 @@
 # SmartTwin
 
 AI-Driven Digital Twin Framework for Intelligent Operational Planning and Decision Support in Small Businesses.
-KTU B.Tech CSE, project group 10 (Joshwa, Gopika Shiju, Jerrin Joji, Layana Sunny). Guide: Prof. Mary Tressa Thomas.
+KTU B.Tech CSE, project group 10 (Joshwa, Gopika Shiju, Jerin Joji, Layana Sunny). Guide: Prof. Mary Tressa Thomas.
 
 ## Quick start
 ```bash
