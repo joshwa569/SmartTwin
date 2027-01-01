@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./data/synthetic/*.csv)",
+      "Read(./data/external/**)",
+      "Read(./docs/*.pdf)",
+      "Read(./docs/*.pptx)",
+      "Read(./docs/*.docx)"
+    ]
+  }
+}
